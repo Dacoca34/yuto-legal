@@ -4,7 +4,7 @@ title: Política de privacidad · Hey Yuto
 
 # Política de privacidad
 
-Última actualización: 10 de noviembre de 2026
+Última actualización: 10 de diciembre de 2026
 
 Hey Yuto es una app para llevar tus finanzas personales. Esta política explica qué datos guarda, para qué, dónde y cómo puedes verlos o borrarlos. Se rige por la Ley 81 de 2019 de Protección de Datos Personales de Panamá.
 
@@ -36,15 +36,16 @@ Si importas un Excel, el archivo se lee en tu teléfono; solo se guardan los mov
 
 ## Para qué los usamos
 
-Solo para que la app funcione para ti: mostrarte tus saldos, proyectar tu mes, recordarte pagos, leer tus facturas y ayudarte a ahorrar. **No vendemos tus datos, no mostramos publicidad y no usamos herramientas de análisis ni rastreo.**
+Solo para que la app funcione para ti: mostrarte tus saldos, proyectar tu mes, recordarte pagos, leer tus facturas y ayudarte a ahorrar. **No vendemos tus datos ni mostramos publicidad dentro de la app.** Lo único de medición que usamos es la de Meta, para saber si nuestros anuncios en Facebook e Instagram traen gente a Yuto (ver abajo).
 
 ## Con quién se comparten
 
-Solo con los servicios que hacen funcionar la app, que procesan los datos por cuenta nuestra:
+Con los servicios que hacen funcionar la app, que procesan los datos por cuenta nuestra, y con Meta para medir nuestros anuncios:
 
 - **Supabase** guarda tu cuenta y tus datos. Sus servidores están en Estados Unidos (Oregón), así que tus datos se transfieren fuera de Panamá.
 - **Google Play** cobra tu suscripción. Nos dice qué plan compraste y si sigue activo; nosotros le mandamos solo un identificador de tu cuenta de Hey Yuto (no tu correo) para ligar la compra a tu cuenta.
 - **Google Firebase** envía los recordatorios a tu teléfono. Solo recibe el identificador del teléfono y el texto del recordatorio.
+- **Meta** (Facebook e Instagram) mide nuestros anuncios. Recibe el identificador de publicidad de tu teléfono, datos técnicos del teléfono (modelo, versión de Android, idioma) y solo estos hechos: que instalaste y abriste Yuto, que creaste tu cuenta y empezó tu prueba, y, si pagas un plan, cuál y su precio. **Nunca recibe tu correo, tu nombre, tus movimientos, tus cuentas ni tus montos.** Puedes borrar o cambiar el identificador de publicidad en los Ajustes de tu teléfono (Google > Anuncios).
 - **Anthropic** lee la foto de una factura cuando la escaneas, para sacar los productos y montos, y la de la etiqueta de un precio, para sacar el producto y el precio, y las páginas de un estado de cuenta en PDF cuando lo importas, para sacar los movimientos (el PDF no se guarda). Cuando le preguntas algo a Yuto, recibe tu pregunta, la foto que adjuntes, un resumen de tus finanzas del mes y los movimientos que Yuto busque para responderte. No usa nada de esto para entrenar sus modelos.
 
 Fuera de eso, solo entregaríamos datos si una autoridad competente lo exige conforme a la ley.
